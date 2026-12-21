@@ -131,12 +131,21 @@ figure+figure .film:before{background:linear-gradient(130deg,#031a3880,#2f185c99
 }
 @media (max-width: 800px) {
     .hero {
-        background-size: 100% auto;
-        background-position: center 68px;
-        background-repeat: no-repeat;
-        padding: 270px 5vw 40px;
+        background: #09090d;
+        padding: 68px 5vw 40px;
         min-height: 0;
-        align-items: flex-start;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .hero::before {
+        content: '';
+        display: block;
+        width: calc(100% + 10vw);
+        margin: 0 -5vw 24px;
+        aspect-ratio: 4 / 3;
+        background: url("../images/Confident\ keynote\ with\ secure\ phone\ grip.png") 70% center / cover no-repeat;
+        flex: none;
     }
 
     .hero h1 {
@@ -358,21 +367,21 @@ film.src="../images/portboost-trailer.mp4";
     <div class="pricing-panel" id="cinematic-pricing">
       <div class="pricing-panel-head"><span class="pricing-eyebrow">Cinematic storytelling</span><h3>Trailers &amp; promotional videos</h3><p>One cinematic film, built around your app and the story you want to tell.</p></div>
       <div class="price-table-head"><span>Video length</span><span>Starting price</span></div>
-      <div class="price-list"><button type="button" class="price-row" onclick="brief('Cinematic Trailer','30-second trailer')" aria-label="Choose 30 seconds, $499">
+      <div class="price-list"><button type="button" class="price-row" onclick="brief('Cinematic Trailer','30-second trailer')" aria-label="Choose 30 seconds, $750">
       <span class="tier-detail"><span class="tier-duration">30 seconds</span><span class="tier-use">Quick product introduction</span></span>
-      <span class="tier-price">$499</span><span class="tier-arrow" aria-hidden="true">↗</span>
-    </button><button type="button" class="price-row recommended" onclick="brief('Cinematic Trailer','60-second trailer')" aria-label="Choose 60 seconds, $899, recommended">
+      <span class="tier-price">$750</span><span class="tier-arrow" aria-hidden="true">↗</span>
+    </button><button type="button" class="price-row recommended" onclick="brief('Cinematic Trailer','60-second trailer')" aria-label="Choose 60 seconds, $1,500, recommended">
       <span class="tier-detail"><span class="tier-duration">60 seconds<span class="recommend-tag">Recommended</span></span><span class="tier-use">Launch trailer or website hero</span></span>
-      <span class="tier-price">$899</span><span class="tier-arrow" aria-hidden="true">↗</span>
-    </button><button type="button" class="price-row" onclick="brief('Cinematic Trailer','90-second trailer')" aria-label="Choose 90 seconds, $1,199">
+      <span class="tier-price">$1,500</span><span class="tier-arrow" aria-hidden="true">↗</span>
+    </button><button type="button" class="price-row" onclick="brief('Cinematic Trailer','90-second trailer')" aria-label="Choose 90 seconds, $2,250">
       <span class="tier-detail"><span class="tier-duration">90 seconds</span><span class="tier-use">More room for your story</span></span>
-      <span class="tier-price">$1,199</span><span class="tier-arrow" aria-hidden="true">↗</span>
-    </button><button type="button" class="price-row" onclick="brief('Cinematic Trailer','2-minute trailer')" aria-label="Choose 2 minutes, $1,499">
+      <span class="tier-price">$2,250</span><span class="tier-arrow" aria-hidden="true">↗</span>
+    </button><button type="button" class="price-row" onclick="brief('Cinematic Trailer','2-minute trailer')" aria-label="Choose 2 minutes, $3,000">
       <span class="tier-detail"><span class="tier-duration">2 minutes</span><span class="tier-use">Product story with deeper context</span></span>
-      <span class="tier-price">$1,499</span><span class="tier-arrow" aria-hidden="true">↗</span>
-    </button><button type="button" class="price-row" onclick="brief('Cinematic Trailer','3-minute trailer')" aria-label="Choose 3 minutes, $1,999">
+      <span class="tier-price">$3,000</span><span class="tier-arrow" aria-hidden="true">↗</span>
+    </button><button type="button" class="price-row" onclick="brief('Cinematic Trailer','3-minute trailer')" aria-label="Choose 3 minutes, $4,500">
       <span class="tier-detail"><span class="tier-duration">3 minutes</span><span class="tier-use">Full narrative or brand film</span></span>
-      <span class="tier-price">$1,999</span><span class="tier-arrow" aria-hidden="true">↗</span>
+      <span class="tier-price">$4,500</span><span class="tier-arrow" aria-hidden="true">↗</span>
     </button><button type="button" class="price-row" onclick="brief('Cinematic Trailer','Custom-length trailer')" aria-label="Choose 3+ minutes, Custom quote">
       <span class="tier-detail"><span class="tier-duration">3+ minutes</span><span class="tier-use">Long-form or complex production</span></span>
       <span class="tier-price">Custom quote</span><span class="tier-arrow" aria-hidden="true">↗</span>
